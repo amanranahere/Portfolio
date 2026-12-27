@@ -8,10 +8,12 @@ import HungrySnake from "../components/Projects/HungrySnake.jsx";
 import FlappyBird from "../components/Projects/FlappyBird.jsx";
 import BrickBreaker from "../components/Projects/BrickBreaker.jsx";
 import CodeBits from "../components/Projects/CodeBits.jsx";
+import VideoProctoring from "../components/Projects/VideoProctoring.jsx";
 
 const project = {
   codeBits: <CodeBits />,
   vidron: <Vidron />,
+  videoProctoring: <VideoProctoring />,
   weblog: <Weblog />,
   currencyConverter: <CurrencyConverter />,
   hungrySnake: <HungrySnake />,
