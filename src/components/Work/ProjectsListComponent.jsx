@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { IoMdArrowRoundForward } from "react-icons/io";
+import VpsImg from "../../assets/images/vpsFeatures.webp";
 import CodebitsImg from "../../assets/images/codebitsHero.png";
 import WeblogImg from "../../assets/images/weblogAllBlogs.png";
 import VidronImg from "../../assets/images/vidronHome.png";
@@ -63,6 +64,18 @@ function ProjectsListComponent() {
       img: (
         <img
           src={WeblogImg}
+          alt="Project Preview"
+          className="w-full h-full object-cover project-img"
+        />
+      ),
+    },
+    {
+      name: "Video Proctoring",
+      type: "AI Monitoring Tool",
+      path: "videoProctoring",
+      img: (
+        <img
+          src={VpsImg}
           alt="Project Preview"
           className="w-full h-full object-cover project-img"
         />
